@@ -1,41 +1,50 @@
-# OEM/ODM Customization, Factory QC & Export Compliance
+# OEM/ODM Manufacturing, Factory QC & Export Compliance (UN38.3 / IEC 62619)
 
-**Shandong Yimu Technology Co., Ltd. (Yimu Energy)** is a factory-direct manufacturer in Licheng District, Jinan, Shandong, China, serving solar distributors, importers, EPC contractors, and private-label residential storage brands worldwide.
+**Yimu Energy** (**Shandong Yimu Technology Co., Ltd.**) manufactures 48V-class (`51.2V`) IP65 residential LiFePO4 solar storage batteries in **Licheng District, Jinan, Shandong, China**, serving global solar distributors, importers, EPC contractors, and private-label brands.
 
-- **Factory Overview & Quality Workflow:** [https://yimuenergy.com/about/](https://yimuenergy.com/about/)
+- **Factory & Quality Workflow:** [https://yimuenergy.com/about/](https://yimuenergy.com/about/)
 - **Full 8-Model Catalog:** [https://yimuenergy.com/products/](https://yimuenergy.com/products/)
 
 ---
 
 ## 1. B2B Supply & OEM/ODM Terms
 
-| Item | Standard Specification |
+| Parameter | Standard B2B Terms |
 | :--- | :--- |
-| **Sample Orders** | 1-unit technical evaluation samples supported |
-| **OEM/ODM MOQ** | **5 units** (private-label branding, custom enclosure colors, packaging, preset BMS protocols) |
+| **Sample Orders** | Supported (1-unit technical evaluation available) |
+| **OEM / ODM MOQ** | Starting from **5 units** |
 | **Standard Production Lead Time** | **15 working days** |
-| **Cell Grade & Cycle Life** | Grade-A prismatic LiFePO4 cells · **8,000 cycles @ 80% DoD (25°C)** |
-| **Factory Warranty** | 10-year factory warranty |
-| **Enclosure Rating** | IP65 across all 8 models (`5.12 kWh` – `20.48 kWh`) |
+| **Customization Scope** | Private-label silk-screen branding, custom enclosure colors/designs, preset BMS inverter protocols, localized packaging |
+| **Cycle Life & Warranty** | Grade-A prismatic LiFePO4 cells · **8,000 cycles @ 80% DoD (25°C)** · **10-year factory warranty** |
 
 ---
 
 ## 2. Export Certifications & Compliance Documentation
 
-Yimu Energy provides model-specific export and safety documentation packages for international sea/air freight and local grid/installer compliance:
-- **UN38.3** (Lithium battery transport testing)
-- **MSDS** (Material Safety Data Sheet for Class 9 dangerous goods shipping)
-- **CE**
-- **IEC 62619** (Safety requirements for secondary lithium cells and batteries in industrial applications)
-- **RoHS**
+Yimu Energy prepares model-specific export and safety documentation for international sea/air freight and regional grid/installer compliance:
 
-*Note: Always confirm destination-country import rules and local utility/inspector certification requirements with our export team before placing container orders.*
+- **`UN38.3`** (Lithium battery transport testing for Class 9 dangerous goods sea/air freight)
+- **`MSDS`** (Material Safety Data Sheet for freight forwarders and customs clearance)
+- **`CE`** (European conformity documentation)
+- **`IEC 62619`** (Safety requirements for secondary lithium cells and batteries for industrial/stationary applications)
+- **`RoHS`** (Restriction of Hazardous Substances)
+
+> **Logistics Note:** Confirm destination port rules and Class 9 UN38.3 dangerous-goods packaging requirements with your freight forwarder prior to booking LCL or FCL ocean shipments.
 
 ---
 
-## 3. Pre-Shipment Factory QC & Inverter Alignment
+## 3. Pre-Shipment Factory Quality Control Workflow
 
-1. **Cell Sorting & Matching:** Incoming Grade-A LiFePO4 cells are screened for capacity, open-circuit voltage, and internal resistance consistency.
-2. **Aging & Load Validation:** Assembled packs undergo full charge-discharge aging cycles and BMS protection verification.
-3. **Inverter Protocol Pre-Setting:** Provide your target inverter brand/model (e.g., Deye, Growatt, Victron, Sol-Ark) before production so engineers preset the CAN/RS485 profile and include verified RJ45 cables in the export crate.
-4. **Contact for Datasheets & Wholesale Quotes:** `yimu5089@gmail.com` | WhatsApp `+86-18254145089` | [https://yimuenergy.com/](https://yimuenergy.com/)
+1. **Grade-A Cell Sorting & Matching:** Incoming prismatic LiFePO4 cells are inspected for capacity, internal resistance, and open-circuit voltage consistency before pack assembly.
+2. **BMS Protocol & Inverter Validation:** Smart BMS units are configured for target hybrid/off-grid inverter ecosystems (`Deye`, `Growatt`, `Victron`, `Sol-Ark`, etc.) and checked for CAN/RS485 telemetry.
+3. **Charge-Discharge Aging Test:** Assembled battery packs undergo controlled charge/discharge aging cycles to verify thermal stability and BMS protection thresholds.
+4. **IP65 Enclosure & Export Crating:** Sealed enclosures, waterproof cable glands, and export-grade UN-compliant packaging are verified prior to shipment.
+
+---
+
+## Contact Shandong Yimu Technology Co., Ltd.
+
+- **Website:** [https://yimuenergy.com/](https://yimuenergy.com/)
+- **Email:** `yimu5089@gmail.com`
+- **Phone / WhatsApp:** `+86-18254145089`
+- **Location:** Licheng District, Jinan, Shandong, China

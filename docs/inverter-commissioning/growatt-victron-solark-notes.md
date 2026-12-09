@@ -1,34 +1,45 @@
-# Growatt, Victron, Sol-Ark & Luxpower Integration Notes
+# Growatt, Victron, Sol-Ark & Luxpower — BMS Integration Checklist
 
-Yimu Energy 51.2V (48V-class) IP65 LiFePO4 batteries integrate a Smart BMS supporting **CAN** and **RS485** closed-loop communication with major hybrid and off-grid inverter ecosystems.
+Yimu Energy **51.2V (48V-class) IP65 LiFePO4 batteries** include Smart BMS hardware with **CAN and RS485** interfaces compatible with major residential hybrid and off-grid inverter ecosystems, including **Growatt, Victron Energy, Sol-Ark, Luxpower, Sunsynk, SMA, GoodWe, Sungrow, Sofar, and Voltronic**.
 
-> **Safety & Verification Notice:** Pinouts, DIP switch tables, and BMS protocol IDs can vary by inverter hardware revision and regional firmware. All unverified inverter-specific values below are intentionally marked `[VERIFY WITH FACTORY BMS MANUAL]` so installers never guess wiring. Request batch-matched protocol files at [https://yimuenergy.com/about/](https://yimuenergy.com/about/) or `yimu5089@gmail.com`.
+> **Engineering Safety Note:** Specific RJ45 pin assignments, inverter protocol selection codes, and BMS DIP switch positions can vary by inverter model and battery firmware revision. Fields marked `[VERIFY WITH FACTORY BMS MANUAL]` must be confirmed against the Yimu Energy factory BMS manual shipped with your batch before energizing.
 
 ---
 
-## 1. Inverter Ecosystem Summary Matrix
+## 1. Pre-Commissioning Compatibility Checklist
 
-| Inverter Brand | Preferred Interface | Standard BMS Protocol | Inverter-Side Port | Battery-Side Port & Pinout | Inverter Menu Setting |
+Before connecting any closed-loop communication cable:
+
+1. **Confirm Inverter DC Operating Window:** Verify the inverter accepts a 16S LiFePO4 voltage window (`44.8V – 57.6V` typical operating range, up to `58.4V` max charge depending on profile).
+2. **Match Continuous BMS Amps:** Verify inverter `Max Charge / Discharge Current` does not exceed the battery bank's continuous BMS rating (`100A`, `150A`, or `200A` per unit; see [BMS Current & DC Sizing Guide](../engineering/bms-current-and-dc-sizing.md)).
+3. **Confirm Protocol & Cable Pinout:** Never assume a standard T568B Ethernet patch cable matches both the inverter `BMS/CAN` port and the battery `CAN` port.
+
+---
+
+## 2. Brand-by-Brand Integration Parameters
+
+| Inverter Brand | Target Port | Bus Type | Inverter Protocol / Setting | RJ45 Pinout (Inverter Side) | Battery DIP / Protocol Setting |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Deye / Sunsynk** | CAN (500 kbps) | Standard CAN (`00`) | `BMS` (Pin 4 CAN-H, Pin 5 CAN-L) | [See Deye Guide](deye-can-rs485-setup.md) | `Settings > Battery > Lithium > 00` |
-| **Growatt** | CAN / RS485 | `[VERIFY WITH FACTORY BMS MANUAL]` | `[VERIFY WITH FACTORY BMS MANUAL]` | `[VERIFY WITH FACTORY BMS MANUAL]` | `[VERIFY WITH FACTORY BMS MANUAL]` |
-| **Victron Energy (GX / Cerbo GX)** | BMS-Can (500 kbps) | `[VERIFY WITH FACTORY BMS MANUAL]` | `BMS-Can` (VE.Can type A/B) | `[VERIFY WITH FACTORY BMS MANUAL]` | DVCC enabled (`[VERIFY WITH FACTORY BMS MANUAL]`) |
-| **Sol-Ark** | CAN | `[VERIFY WITH FACTORY BMS MANUAL]` | `CANBus / BMS` | `[VERIFY WITH FACTORY BMS MANUAL]` | `Batt Setup > BMS Lithium` (`[VERIFY WITH FACTORY BMS MANUAL]`) |
-| **Luxpower** | CAN / RS485 | `[VERIFY WITH FACTORY BMS MANUAL]` | `BMS` | `[VERIFY WITH FACTORY BMS MANUAL]` | `[VERIFY WITH FACTORY BMS MANUAL]` |
+| **Deye / Sunsynk / Sol-Ark** | `BMS` / `CAN` | CAN (preferred) | `Lithium` Mode (`00` typical for standard CAN; `[VERIFY WITH FACTORY BMS MANUAL]`) | Pin 4 = CAN-H, Pin 5 = CAN-L (Deye LV standard) | `[VERIFY WITH FACTORY BMS MANUAL]` |
+| **Growatt** (SPF / SPH) | `BMS` | CAN or RS485 | `[VERIFY WITH FACTORY BMS MANUAL]` (e.g., Protocol `L01`–`L52` depending on SPF vs. SPH) | `[VERIFY WITH FACTORY BMS MANUAL]` | `[VERIFY WITH FACTORY BMS MANUAL]` |
+| **Victron Energy** (Cerbo GX / Venus OS) | `BMS-Can` (500 kbps) | CAN | Enable `BMS-Can` 500 kbps in Venus OS DVCC settings (`[VERIFY WITH FACTORY BMS MANUAL]`) | Victron `BMS-Can` standard (`[VERIFY WITH FACTORY BMS MANUAL]` for crossover cable) | `[VERIFY WITH FACTORY BMS MANUAL]` |
+| **Luxpower** (LXP / SNA) | `BMS` / `CAN` | CAN | `[VERIFY WITH FACTORY BMS MANUAL]` | `[VERIFY WITH FACTORY BMS MANUAL]` | `[VERIFY WITH FACTORY BMS MANUAL]` |
+| **Voltronic / Axpert** | `BMS` | RS485 / CAN | `[VERIFY WITH FACTORY BMS MANUAL]` | `[VERIFY WITH FACTORY BMS MANUAL]` | `[VERIFY WITH FACTORY BMS MANUAL]` |
 
 ---
 
-## 2. Pre-Commissioning Checklist (All Brands)
+## 3. Open-Loop Fallback Guidelines (Only When Closed-Loop Is Unavailable)
 
-1. Confirm inverter firmware version and requested battery protocol **before shipment** (Yimu Energy presets BMS protocols for B2B & OEM/ODM orders from 5 units MOQ).
-2. Always test RJ45 pin-to-pin continuity with a multimeter before plugging into live equipment. Never assume a standard Ethernet patch cable matches BMS-to-inverter pinouts.
-3. Verify battery resting voltage (`51.2V – 53.4V`) and power on the battery BMS before closing the DC breaker to allow internal pre-charge.
-4. Confirm live SOC %, pack voltage, temperature, and charge/discharge amp limits appear on the inverter / GX monitoring interface before applying heavy AC loads.
+If commissioning a legacy inverter without closed-loop BMS communication:
+- Set bulk/absorption charge voltage, float voltage, and low-DC cut-off strictly within the specific Yimu battery datasheet limits (`[VERIFY WITH FACTORY BMS MANUAL]` for exact model charge/float voltages).
+- Manually cap inverter `Max Charge Current` and `Max Discharge Current` below the battery's continuous BMS rating with a safety margin.
+- Note that SOC % calculated by voltage alone on LiFePO4's flat discharge curve will drift; closed-loop CAN/RS485 communication is always recommended for residential deployments.
 
 ---
 
-## 3. Related References
+## 4. Pre-Shipment Factory Protocol Preset (OEM/ODM & Distributors)
 
-- [All 8 Yimu Energy 51.2V IP65 Battery Models](https://yimuenergy.com/products/)
-- [100A vs. 150A vs. 200A BMS Current Sizing Reference](../engineering/bms-current-and-dc-sizing.md)
-- [Off-Grid Solar Storage Systems](https://yimuenergy.com/solutions/off-grid-solar-storage/)
+For distributors and EPCs standardizing on a specific inverter brand (e.g., Growatt SPH, Victron Cerbo GX, or Sol-Ark 15K), Yimu Energy presets the target BMS communication profile and tests closed-loop communication prior to crating.
+
+- **Product Matrix:** [https://yimuenergy.com/products/](https://yimuenergy.com/products/)
+- **OEM/ODM & Factory Verification:** [https://yimuenergy.com/about/](https://yimuenergy.com/about/)

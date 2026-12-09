@@ -1,30 +1,41 @@
-# IP65 vs. IP20 Enclosures & Field Installation Rules
+# IP65 vs. IP20 Enclosures — Site Placement & Field Installation Rules
 
-> **Quick Engineering Summary:** Under **IEC 60529**, an **IP20** battery is restricted to dry, climate-controlled indoor rooms with zero moisture protection. An **IP65** enclosure is dust-tight (Level 6) and protected against water jets from any direction (Level 5), making it suitable for unheated garages, damp basements, coastal homes, dusty workshops, and sheltered exterior walls—provided installers preserve shade, airflow clearance, drip loops, and sealed waterproof cable glands.
+All eight Yimu Energy residential 51.2V LiFePO4 battery models (`YB100`, `YB200`, `YJ100`, `YJ200`, `YL300`, `YL400`, `YD300`, `YD400`) are built with **IP65-rated enclosures** (IEC 60529). This guide defines where IP65 is mandatory, what IP65 does *not* permit, and five field installation rules to preserve the environmental seal.
 
-All 8 Yimu Energy 51.2V models ([YB100](https://yimuenergy.com/yb100/), [YB200](https://yimuenergy.com/yb200/), [YJ100](https://yimuenergy.com/yj100/), [YJ200](https://yimuenergy.com/yj200/), [YL300](https://yimuenergy.com/yl300/), [YL400](https://yimuenergy.com/yl400/), [YD300](https://yimuenergy.com/yd300/), [YD400](https://yimuenergy.com/yd400/)) feature **IP65-sealed enclosures**.
+- **Explore All 8 IP65 Models:** [https://yimuenergy.com/products/](https://yimuenergy.com/products/)
 
 ---
 
-## 1. IEC 60529 Enclosure Comparison
+## 1. IEC 60529 Comparison: IP20 vs. IP54 vs. IP65
 
-| Technical Criterion | IP20 Enclosure | IP54 Enclosure | IP65 Enclosure |
+| Criterion | IP20 Enclosure | IP54 Enclosure | IP65 Enclosure (Yimu Standard) |
 | :--- | :--- | :--- | :--- |
-| **Solid & Dust Protection** | Objects >12.5 mm only; open vents admit fine dust | Dust-protected; limited ingress over time | **Dust-tight (Level 6):** Complete seal against fine dust |
-| **Water Protection** | **None (Level 0):** Zero drip or condensation protection | Splashing water only (Level 4) | **Water jets (Level 5):** Resists driving spray from any angle |
-| **Permitted Locations** | Dry, climate-controlled indoor rooms | Clean dry garages | Unheated garages, damp basements, coastal rooms, workshops & sheltered exterior walls |
+| **Dust Protection (1st Digit)** | Objects >12.5 mm only; open vent slots admit fine dust | Dust-protected; limited dust may enter over time | **Dust-tight (Level 6):** Complete seal against fine airborne dust |
+| **Liquid Protection (2nd Digit)** | **None (Level 0):** Zero protection against drips or condensation | Splashing water only (Level 4) | **Water jets (Level 5):** Resists pressurized water jets & driving spray from any direction |
+| **Permitted Locations** | Dry, climate-controlled indoor rooms only | Clean indoor garages with low humidity | Unheated garages, damp basements, coastal rooms, dusty workshops & sheltered exterior walls |
 
-### Honest Engineering Boundaries
-- **IP65 is NOT submersible:** Do not install in standing floodwater (which requires IP67/IP68). Elevate floor/rack units on a concrete plinth or mount wall units above flood lines.
-- **No direct afternoon sun:** Sealed IP65 cabinets rely on passive heat dissipation; direct solar radiation can raise internal cell temperatures `10°C – 15°C` above ambient. Always mount under an overhead canopy or shaded wall.
-- **0°C Charging Limit:** Standard LiFePO4 cells cannot be charged below `0°C` without thermal protection/heating. Keep charging ambient within `0°C – 55°C`.
+> **Critical Engineering Boundary:** **IP65 means dust-tight and weather-resistant—not waterproof for submersion.** Do *not* install IP65 batteries in standing floodwater (requires IP67/IP68), bake them in unshaded direct midday sun, or charge standard LiFePO4 cells below `0°C`.
 
 ---
 
-## 2. Five Field Mistakes That Void IP65 Protection
+## 2. Site-by-Site Placement Matrix
 
-1. **Unsealed Knockouts or Uncapped Communication Ports:** Always use IP65/IP68 compression glands matched to cable OD and cap unused RS485/CAN ports.
-2. **Top-Entry Conduits Without Drip Loops:** Route cables bottom-up whenever possible and form a **U-shaped drip loop** below the gland.
-3. **Mounting in Unshaded Direct Sunlight:** Provide an overhead sun/rain canopy and maintain `10 – 15 cm` airflow clearance.
-4. **Skipping Garage Vehicle Protection:** Install steel bollards/wheel stops in residential garages for floor-standing or low wall-mounted units.
-5. **Mixing Indoor IP20 Breakers Outside the Enclosure:** Ensure any external DC isolator/breaker box matches the site's IP/NEMA rating.
+| Installation Environment | Minimum Rating | Mandatory Site Safeguards | Recommended Yimu 51.2V IP65 Models |
+| :--- | :--- | :--- | :--- |
+| **Climate-Controlled Utility Room** | IP20 or IP65 | Maintain 10–15 cm ventilation clearance | [YB100 (5.12 kWh)](https://yimuenergy.com/yb100/) · [YB200 (10.24 kWh)](https://yimuenergy.com/yb200/) |
+| **Unheated Residential Garage** | **IP65 Recommended** | Install vehicle bollards/wheel stops; keep charging ambient >0°C | [YB200](https://yimuenergy.com/yb200/) · [YD300 (15.36 kWh)](https://yimuenergy.com/yd300/) |
+| **Damp Basement / Flood-Prone Zone** | **IP65 Mandatory** | Wall-mount above historic flood line or use a raised concrete plinth | [YB200 (10.24 kWh)](https://yimuenergy.com/yb200/) elevated wall-mount |
+| **Sheltered Exterior Wall (Under Eaves)** | **IP65 Mandatory** | Overhead rain/sun canopy; sealed glands; bottom-up conduits with drip loops | [YB200](https://yimuenergy.com/yb200/) · [YD400 (20.48 kWh)](https://yimuenergy.com/yd400/) |
+| **Coastal / Island Home (<5 km to Sea)** | **IP65 Mandatory** | Avoid direct sea-spray walls; use marine-grade sealed glands & lugs | [YL300 (15.36 kWh)](https://yimuenergy.com/yl300/) · [YD400](https://yimuenergy.com/yd400/) |
+| **Dusty Workshop / Off-Grid Pump Shed** | **IP65 Mandatory** | Shaded natural ventilation; proper DC breaker sizing | [YJ100](https://yimuenergy.com/yj100/) · [YJ200](https://yimuenergy.com/yj200/) · [YL400](https://yimuenergy.com/yl400/) |
+| **Exposed Open Yard (No Roof / Shade)** | **Do Not Install Bare** | Construct a ventilated, shaded weather shelter | Sheltered [YL400](https://yimuenergy.com/yl400/) / [YD400](https://yimuenergy.com/yd400/) |
+
+---
+
+## 3. Five Field Mistakes That Silently Void an IP65 Seal
+
+1. **Unsealed Knockouts or Unused Comm Ports:** Always use IP65/IP68 compression glands matched to cable OD and keep blanking caps on unused RJ45 ports.
+2. **Top-Entry Conduits Without Drip Loops:** Route conduits from the bottom or side where possible, and form a **U-shaped drip loop** below the gland so condensation drips off before reaching the seal.
+3. **Direct Afternoon Sun Exposure:** Sealed passive-cooled IP65 enclosures in direct sunlight can run **10°C–15°C above ambient**, triggering thermal derating above 45°C. Mount on shaded walls beneath a canopy.
+4. **Blocking Passive Airflow Clearances:** Maintain at least `10–15 cm` clearance around cabinet sides and heatsinks.
+5. **Charging Below 0°C:** Do not rely on IP65 sealing to protect against cold-weather lithium plating; keep charging ambient within `0°C – 55°C`.
