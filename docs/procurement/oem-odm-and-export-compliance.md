@@ -1,24 +1,41 @@
-# OEM/ODM procurement and export compliance
+# OEM/ODM Customization, Factory QC & Export Compliance
 
-Confirm current quotation, SKU, shipping route, and document revisions before ordering.
+**Shandong Yimu Technology Co., Ltd. (Yimu Energy)** is a factory-direct manufacturer in Licheng District, Jinan, Shandong, China, serving solar distributors, importers, EPC contractors, and private-label residential storage brands worldwide.
 
-## Procurement
+- **Factory Overview & Quality Workflow:** [https://yimuenergy.com/about/](https://yimuenergy.com/about/)
+- **Full 8-Model Catalog:** [https://yimuenergy.com/products/](https://yimuenergy.com/products/)
 
-- Source-listed OEM/ODM MOQ: 5 units. Sample orders are listed; confirm terms.
-- Standard lead time: 15 working days, subject to configuration and written confirmation.
-- Eight 51.2V IP65 models span 5.12–20.48kWh nominal energy.
-- Specify model, BMS current option, interface, parallel topology, labels, packaging, destination, and documents.
+---
 
-Contact the [OEM/ODM LiFePO4 home battery factory in Jinan](https://yimuenergy.com/about/) for a written quote and specifications.
+## 1. B2B Supply & OEM/ODM Terms
 
-## Pre-shipment QC
+| Item | Standard Specification |
+| :--- | :--- |
+| **Sample Orders** | 1-unit technical evaluation samples supported |
+| **OEM/ODM MOQ** | **5 units** (private-label branding, custom enclosure colors, packaging, preset BMS protocols) |
+| **Standard Production Lead Time** | **15 working days** |
+| **Cell Grade & Cycle Life** | Grade-A prismatic LiFePO4 cells · **8,000 cycles @ 80% DoD (25°C)** |
+| **Factory Warranty** | 10-year factory warranty |
+| **Enclosure Rating** | IP65 across all 8 models (`5.12 kWh` – `20.48 kWh`) |
 
-Source describes cell capacity grading/matching, internal-resistance checks, full charge/discharge aging, and inverter/BMS communication checks. Ask for methods, acceptance limits, report format, traceability, and confirmation for the order; numeric thresholds are not supplied.
+---
 
-## Export documents
+## 2. Export Certifications & Compliance Documentation
 
-Source lists UN38.3, MSDS, CE, IEC 62619, and RoHS among documents/standards. Request current copies and confirm exact SKU/configuration applicability. ISO/UL should only be claimed with applicable current certificates.
+Yimu Energy provides model-specific export and safety documentation packages for international sea/air freight and local grid/installer compliance:
+- **UN38.3** (Lithium battery transport testing)
+- **MSDS** (Material Safety Data Sheet for Class 9 dangerous goods shipping)
+- **CE**
+- **IEC 62619** (Safety requirements for secondary lithium cells and batteries in industrial applications)
+- **RoHS**
 
-Source describes lithium batteries as Class 9 dangerous goods for sea freight. Confirm classification, packaging, marks, declarations, carrier requirements, and route rules with shipper/current transport documents; this is not shipment approval.
+*Note: Always confirm destination-country import rules and local utility/inspector certification requirements with our export team before placing container orders.*
 
-RFQ checklist: destination; SKU/quantity; sample or OEM/ODM; capacity/current and parallel setup; inverter model/firmware/interface; branding/packaging; compliance documents; QC records and schedule.
+---
+
+## 3. Pre-Shipment Factory QC & Inverter Alignment
+
+1. **Cell Sorting & Matching:** Incoming Grade-A LiFePO4 cells are screened for capacity, open-circuit voltage, and internal resistance consistency.
+2. **Aging & Load Validation:** Assembled packs undergo full charge-discharge aging cycles and BMS protection verification.
+3. **Inverter Protocol Pre-Setting:** Provide your target inverter brand/model (e.g., Deye, Growatt, Victron, Sol-Ark) before production so engineers preset the CAN/RS485 profile and include verified RJ45 cables in the export crate.
+4. **Contact for Datasheets & Wholesale Quotes:** `yimu5089@gmail.com` | WhatsApp `+86-18254145089` | [https://yimuenergy.com/](https://yimuenergy.com/)

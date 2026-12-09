@@ -1,7 +1,4 @@
 .DS_Store
 Thumbs.db
-*.swp
 *.tmp
-__pycache__/
-*.py[cod]
-.venv/
+*.bak
